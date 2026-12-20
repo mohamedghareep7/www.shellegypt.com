@@ -1,6 +1,7 @@
 import requests
 from bs4 import BeautifulSoup
 import csv
+import pandas
 
 all_products = []
 for pages in range(1,3) :
